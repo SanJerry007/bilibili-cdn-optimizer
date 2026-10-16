@@ -1,8 +1,0 @@
-[submodule "guards"]
-	path = guards
-	url = https://github.com/example-org/fleet-guards.git
-	branch = main
-[submodule "style"]
-	path = style
-	url = https://github.com/example-org/fleet-style.git
-	branch = main
